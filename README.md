@@ -1,4 +1,4 @@
-# Thief The Dark Project Remastered Research
+# Thief: The Dark Project Remastered Research
 
 ### FM storage format
 
