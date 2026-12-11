@@ -1,5 +1,11 @@
 # Thief: The Dark Project Remastered Research
 
+### Disable intro movies
+
+You can pass the argument `-skipmovies` to the game to skip the three different logo videos, and also the text screen
+that cares enough about your photosensitivity to bother you every startup about it, but doesn't care enough to give
+you sufficient time to actually read it.
+
 ### Keybinds
 
 The game by default comes with a weird key setup that autoruns with shift to walk, and your walk and run speeds are
