@@ -34,7 +34,7 @@ they seem to have many differences in the details of their behavior, and don't a
 
 ## T1R FM metadata
 
-`.kpf` files have `campaignimage.png` (an fmthumb-like image) and `campaigninfo.json` (metadata: title/author/description etc.)
+The stock `.kpf` FM files have `campaignimage.png` (an fmthumb-like image) and `campaigninfo.json` (metadata: title/author/description etc.)
 
 The Tarnished Mirror's `campaignimage.png` is 347x187. Unknown if this exact size is required.
 
