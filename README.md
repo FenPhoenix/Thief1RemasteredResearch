@@ -23,7 +23,7 @@ but it doesn't actually load them up when you go to play. I assume this is becau
 performantly or efficiently loaded from. So this means that to check which FMs are installed for T1R, one should
 look for `.zip` files, `.kpf` files, and folders.
 
-`.rar` files are not recognized at all, so that makes things simpler.
+`.rar` files are not recognized at all, which is unlike FMSel (although that's an FMSel feature, not NewDark).
 
 When a `.zip` file and folder with the same names exist, the game shows both (as for example `1MIL_Alcazar_v1` and
 `1MIL_Alcazar_v1.zip`), individually selectable. However, when you select either one, the one it actually loads
