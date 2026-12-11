@@ -120,9 +120,15 @@ to be robust, you'd have to do temp modifications to `cam_mod.ini` to specify an
 the game, and the remove it after game exit, like [AngelLoader does](https://github.com/FenPhoenix/AngelLoader/blob/a888e9f1b9d56c25a9e721229f2188e9b3e9bd05/AngelLoader/GameConfigFiles.cs#L538).
 
 Note that any FM name passed to the game must not have a file extension appended. If you want to load up
-The Tarnished Mirror for example, you should pass `thief-ttm`, not `thief-ttm.kpf`.
+_The Tarnished Mirror_ for example, you should pass `thief-ttm`, not `thief-ttm.kpf`.
 
 Note that if an FM is specified in `cam_mod.ini` and a space is at the end, the game will crash on startup, at least
 on version 1.1.7314.0 (the launch day version) anyway. If you write
 an `fm` line into `cam_mod.ini`, ensure there are no spaces at the end of the FM name. There shouldn't be anyway
 because that would be an invalid file name (at least on Windows), but yeah.
+
+### Bugs / quirks
+
+T1R's engine ("KexDark") inherits NewDark <=1.27's bug of greater-than-16-bit audio files being broken. Endless Rain, for example, plays static instead of the rain sound. FM loaders should convert >16-bit audio files to 16-bit when they interface with T1R.
+
+KexDark does NOT appear to inherit the NewDark <=1.27 bug where `character_detail 0` gets written out to the global config file, as manifested in _Ascend The Dim Valley_. However, the gamma of "1." from _ATDM_'s fm.cfg _does_ get written out globally, but that may be because it kind of _is_ a global setting and FMs aren't really expected to be changing it. But the worst bug is dodged, anyway.
