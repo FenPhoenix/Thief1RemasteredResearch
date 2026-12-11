@@ -29,8 +29,8 @@ When a `.zip` file and folder with the same names exist, the game shows both (as
 `1MIL_Alcazar_v1.zip`), individually selectable. However, when you select either one, the one it actually loads
 up for play is always the `.zip` one. To be able to actually play the folder one, you have to rename it.
 
-I suspect the campaign selection and campaign play parts of the code may have been written by different people, as
-they seem to have many differences in the details of their behavior, and don't always agree on what's valid.
+The campaign selection and campaign play parts of the game seem to have many differences in the details of their
+behavior, and don't always agree on what's valid.
 
 ### T1R FM metadata
 
