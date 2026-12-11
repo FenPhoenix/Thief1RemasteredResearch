@@ -130,4 +130,4 @@ spaces at the end of the FM name. There shouldn't be anyway because that would b
 
 T1R's engine ("KexDark") inherits NewDark <=1.27's bug of greater-than-16-bit audio files being broken. Endless Rain, for example, plays static instead of the rain sound. FM loaders should convert >16-bit audio files to 16-bit when they interface with T1R.
 
-KexDark does NOT appear to inherit the NewDark <=1.27 bug where `character_detail 0` gets written out to the global config file, as manifested in _Ascend The Dim Valley_. However, the gamma of "1." from _ATDM_'s fm.cfg _does_ get written out globally, but that may be because it kind of _is_ a global setting and FMs aren't really expected to be changing it. But the worst bug is dodged, anyway.
+KexDark does NOT appear to inherit the NewDark <=1.27 bug where `character_detail 0` gets written out to the global config file, as manifested in _Ascend The Dim Valley_. However, the gamma of "1." from _ATDM_'s `fm.cfg` _does_ get written out globally, but that may be because it kind of _is_ a global setting and FMs aren't really expected to be changing it. But the worst bug is dodged, anyway.
