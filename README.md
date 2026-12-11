@@ -1,5 +1,13 @@
 # Thief: The Dark Project Remastered Research
 
+### Keybinds
+
+The game by default comes with a weird key setup that autoruns with shift to walk, and your walk and run speeds are
+different than you may be used to with NewDark. There is, however, a `user.bnd` file in `%UserProfile%\Saved Games\Nightdive Studios\Thief Remastered\saves`,
+and you can use your NewDark keybinds to get the NewDark-like movement. It's been so long since I played OldDark Thief 1
+that maybe T1R's movement is actually like the original, but if you've been playing NewDark Thief 1 with Thief 2-style
+keybinds like me, then you can still do that, but you need to manually copy your user.bnd file over, or copy just certain binds into T1R's file, or whatever you want.
+
 ### FM storage format
 
 T1R-specific FMs are packaged in `.kpf` files, which appear to be simply renamed Zip files.
@@ -71,7 +79,7 @@ However, I'm not sure if you can pass mod enables/disables to the game, as the w
 through the API, which T1R doesn't appear to have. It can't support the NewDark FM loader API because that
 requires loaders to be 32-bit by necessity of NewDark game executables all being 32-bit, but T1R doesn't appear
 to have a 64-bit version of the API either. So the only way to pass mod includes/excludes would be temporarily
-mucking with cam_mod.ini, as far as I know.
+mucking with `cam_mod.ini`, as far as I know.
 
 ### FM filenames
 
