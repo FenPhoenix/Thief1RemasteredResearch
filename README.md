@@ -91,9 +91,24 @@ T1R would need these characters replaced with underscores (to follow convention,
 
 Screenshots can be taken through Steam, but Steam puts them in some ridiculous directory
 (`C:\Program Files (x86)\Steam\userdata\<User ID>\760\remote\4200960\screenshots`) and they're just named as a
-date/time stamp and an appended number. No way to link them to a particular FM. A bind can be added to user.bnd
+date/time stamp and an appended number. No way to link them to a particular FM. A bind can be added to `user.bnd`
 to take screenshots (`bind print_screen screen_dump`), and `screen_dump` can be executed from the in-game console
 and it does not give a "command not found" message, but either way it appears to do nothing. No screenshots are
 saved to the saved-games directory or anywhere else that I can find.
 
 I don't have the GOG version but presumably the situation would be similar.
+
+### FM loading
+
+You can pass an FM on the command line like `-fm=TDP20AC_theburningbedlam` for example, but then
+if there's also an FM specified in `cam_mod.ini`, the game just loads no FM at all. So if you wanted
+to be robust, you'd have to do temp modifications to `cam_mod.ini` to specify an FM before starting
+the game, and the remove it after game exit, like [AngelLoader does](https://github.com/FenPhoenix/AngelLoader/blob/a888e9f1b9d56c25a9e721229f2188e9b3e9bd05/AngelLoader/GameConfigFiles.cs#L538).
+
+Note that any FM name passed to the game must not have a file extension appended. If you want to load up
+The Tarnished Mirror for example, you should pass `thief-ttm`, not `thief-ttm.kpf`.
+
+Note that if an FM is specified in `cam_mod.ini` and a space is at the end, the game will crash on startup, at least
+on version 1.1.7314.0 (the launch day version) anyway. If you write
+an `fm` line into `cam_mod.ini`, ensure there are no spaces at the end of the FM name. There shouldn't be anyway
+because that would be an invalid file name (at least on Windows), but yeah.
