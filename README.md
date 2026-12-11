@@ -123,9 +123,8 @@ Note that any FM name passed to the game must not have a file extension appended
 _The Tarnished Mirror_ for example, you should pass `thief-ttm`, not `thief-ttm.kpf`.
 
 Note that if an FM is specified in `cam_mod.ini` and a space is at the end, the game will crash on startup, at least
-on version 1.1.7314.0 (the launch day version) anyway. If you write
-an `fm` line into `cam_mod.ini`, ensure there are no spaces at the end of the FM name. There shouldn't be anyway
-because that would be an invalid file name (at least on Windows), but yeah.
+on version 1.1.7314.0 (the launch day version). If you write an `fm` line into `cam_mod.ini`, ensure there are no
+spaces at the end of the FM name. There shouldn't be anyway because that would be an invalid file name (at least on Windows), but yeah.
 
 ### Bugs / quirks
 
