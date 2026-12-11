@@ -18,7 +18,7 @@ keybinds like me, then you can still do that, but you need to manually copy your
 
 T1R-specific FMs are packaged in `.kpf` files, which appear to be simply renamed Zip files.
 
-The game can load FMs from folders or from `.zip` files. It recognizes `.7z` files in the in-game "Campaign" selector,
+The game can load FMs from folders or from `.zip` or `.kpf` files. It recognizes `.7z` files in the in-game "Campaign" selector,
 but it doesn't actually load them up when you go to play. I assume this is because solid archives cannot be
 performantly or efficiently loaded from. So this means that to check which FMs are installed for T1R, one should
 look for `.zip` files, `.kpf` files, and folders.
