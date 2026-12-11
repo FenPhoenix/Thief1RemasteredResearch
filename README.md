@@ -32,7 +32,7 @@ up for play is always the `.zip` one. To be able to actually play the folder one
 I suspect the campaign selection and campaign play parts of the code may have been written by different people, as
 they seem to have many differences in the details of their behavior, and don't always agree on what's valid.
 
-## T1R FM metadata
+### T1R FM metadata
 
 The stock `.kpf` FM files have `campaignimage.png` (an fmthumb-like image) and `campaigninfo.json` (metadata: title/author/description etc.)
 
